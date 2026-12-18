@@ -168,4 +168,4 @@ blur_radius 10
 
 # Meredupkan jendela yang sedang tidak aktif agar fokus lebih jelas
 default_dim_inactive 0.15
-for_window [app_id=".*"] opacity 0.8
+for_window [app_id=".*"] opacity 0.9
