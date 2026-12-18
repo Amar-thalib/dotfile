@@ -1,5 +1,5 @@
 # dotfile
-my arch linux configuraton
+my arch linux configuration
 
 
 
