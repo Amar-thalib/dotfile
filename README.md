@@ -1,5 +1,7 @@
 # dotfile
 my arch linux configuraton
+![Uploading image.png…]()
+
 ## Contents
 
 - WM: swayFX
