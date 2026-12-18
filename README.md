@@ -73,7 +73,7 @@ git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k
 
 ### Create Symbolic Links
 
-> > > > > > > 2e4af0a (nothing)
+
 
 ```bash
 mkdir -p ~/.config
