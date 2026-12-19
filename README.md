@@ -15,7 +15,7 @@ my arch linux configuraton
 - Editor: nvim , vim
 - Bar : waybar
 - Launcher : fuzzel
-
+- Font : jetbrains-mono-nerd
 ## How to Install
 
 ### Requirements
@@ -43,7 +43,10 @@ cd ~/dotfiles
 Install the required packages:
 
 ```bash
-sudo pacman -S git sway waybar fuzzel ghostty neovim zsh tmux
+sudo pacman -S git  waybar fuzzel ghostty neovim zsh tmux
+sudo pacman -S ttf-jetbrains-mono-nerd
+yay -S swayFX 
+paru -S swayFX
 ```
 
 Create symbolic links:
@@ -92,6 +95,20 @@ ln -sfn ~/dotfiles/tmux/.tmux.conf ~/.tmux.conf
 Restart your session to apply the configurations.
 
 no installasion arch here read the wiki
+## links
+## Referensi
+
+- [Arch Wiki: Installation guide](https://wiki.archlinux.org/title/Installation_guide)
+- [Sway](https://github.com/swaywm/sway) / [SwayFX](https://github.com/WillPower3309/swayfx)
+- [Waybar](https://github.com/Alexays/Waybar/wiki)
+- [Fuzzel](https://codeberg.org/dnkl/fuzzel)
+- [Ghostty](https://ghostty.org/docs)
+- [Neovim](https://neovim.io/doc/)
+- [Zsh](https://zsh.sourceforge.io/Doc/)
+- [tmux](https://github.com/tmux/tmux/wiki)
+- [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
+
+
 
 tested on arch only because i use arch btw  
 thank you for read the readme
